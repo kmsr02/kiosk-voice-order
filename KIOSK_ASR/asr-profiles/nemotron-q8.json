@@ -1,0 +1,8 @@
+{
+  "name": "Nemotron 3.5 Q8 · Korean · 320ms",
+  "engine": "nemo_cpp",
+  "model_path": "../models/nemotron-3.5/nemotron-3.5-asr-streaming-0.6b.q8_0.gguf",
+  "runtime_path": "../runtimes/nemo-speech-0.2.0-windows-x86_64-cpu/bin/nemo_speech_asr_c.dll",
+  "language": "ko-KR",
+  "rnnt_right_context": 3
+}

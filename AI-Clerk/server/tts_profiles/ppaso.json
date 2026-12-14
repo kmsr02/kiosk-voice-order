@@ -1,0 +1,9 @@
+{
+  "name": "Ppaso · 한국어 여성 안내 · CPU",
+  "engine": "ppaso",
+  "model": "ppaso-v1",
+  "model_path": "../../.models/ppaso-tts",
+  "speaker": "KR-female",
+  "language": "ko",
+  "speed": 1.0
+}

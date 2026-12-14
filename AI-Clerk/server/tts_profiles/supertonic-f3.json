@@ -1,0 +1,10 @@
+{
+  "name": "Supertonic 3 · 여성 F3 안내 비교",
+  "engine": "supertonic",
+  "model": "supertonic-3",
+  "model_path": "../../.models/supertonic-3",
+  "voice_path": "../../.models/supertonic-3/voice_styles/F3.json",
+  "language": "ko",
+  "speed": 1,
+  "steps": 8
+}

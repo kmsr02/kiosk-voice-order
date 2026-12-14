@@ -1,0 +1,10 @@
+{
+  "name": "Supertonic 3 · 기존 여성 F1 비교",
+  "engine": "supertonic",
+  "model": "supertonic-3",
+  "model_path": "../../.models/supertonic-3",
+  "voice_path": "../../.models/supertonic-3/voice_styles/F1.json",
+  "language": "ko",
+  "speed": 1.0,
+  "steps": 8
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Piper KSS · legacy comparison only",
+  "engine": "piper",
+  "model": "ko_KR-kss-medium",
+  "model_path": "../../.models/piper/ko_KR-kss-medium.onnx",
+  "language": "ko",
+  "speed": 1.0
+}

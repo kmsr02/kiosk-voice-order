@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="test-token" content="__TEST_TOKEN__">
+  <meta name="test-mode" content="__MODE__">
+  <title>AI Clerk · 텍스트 주문 테스트</title>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div><p class="eyebrow">AI CLERK · 개발용 테스트</p><h1>텍스트로 주문해 보세요</h1><p id="mode" class="mode"></p></div>
+      <button id="restart" type="button" class="secondary">새 주문</button>
+    </header>
+    <p class="notice">마이크와 음성 재생 없이 실제 주문 단계로 대화합니다. 직원 호출·포인트·카드 결제는 시뮬레이션합니다. 카드 안내 후 10초 뒤 주문번호가 발급됩니다.</p>
+    <div class="layout">
+      <section class="conversation" aria-label="주문 대화">
+        <div id="messages" role="log" aria-live="polite" aria-relevant="additions"></div>
+        <p id="error" role="alert" hidden></p>
+        <button id="restart-complete" type="button" hidden>처음부터 다시 주문하기</button>
+        <form id="form">
+          <label for="message">주문 메시지</label>
+          <div class="composer"><textarea id="message" maxlength="3000" rows="2" placeholder="예: 포장할게요" disabled></textarea><button id="send" type="submit" disabled>보내기</button></div>
+          <div class="input-footer"><span>Enter 전송 · Shift+Enter 줄바꿈</span><span id="status" role="status">대화 준비 중</span></div>
+        </form>
+      </section>
+      <aside aria-label="주문 상태">
+        <section class="panel"><h2>현재 단계</h2><p id="stage" class="stage">주문 준비</p><p id="phase" class="muted"></p></section>
+        <section class="panel"><h2>장바구니</h2><ul id="cart"><li class="empty">담긴 메뉴가 없습니다.</li></ul><div class="total"><span>합계</span><strong id="total">0원</strong></div></section>
+        <section class="panel examples"><h2>이렇게 시험해 보세요</h2><p>질문에 맞춰 한 문장씩 입력하세요.</p><ol><li>포장할게요</li><li>커피요</li><li>아이스 아메리카노 기본 두 잔</li><li>없어요</li><li>네</li></ol><p>이어지는 질문에 답하면 포인트 선택과 주문번호 안내까지 진행됩니다.</p><p>변경·취소: <b>한 잔으로 바꿔줘</b><br>도움 요청: <b>직원 불러주세요</b><br>장바구니 읽기: <b>장바구니 알려줘</b></p></section>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

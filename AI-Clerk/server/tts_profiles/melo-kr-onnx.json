@@ -1,0 +1,10 @@
+{
+  "name": "MeloTTS 한국어 KR · ONNX CPU",
+  "engine": "melo",
+  "model": "melo-korean",
+  "model_path": "../../.models/melo-korean",
+  "model_file": "model.onnx",
+  "speaker": "KR",
+  "language": "ko",
+  "speed": 1.05
+}

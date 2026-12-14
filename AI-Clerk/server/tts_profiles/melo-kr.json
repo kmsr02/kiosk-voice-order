@@ -1,0 +1,9 @@
+{
+  "name": "MeloTTS 한국어 KR · 빠른 안내 비교",
+  "engine": "melo",
+  "model": "melo-korean",
+  "model_path": "../../.models/melo-korean",
+  "speaker": "KR",
+  "language": "ko",
+  "speed": 1.05
+}

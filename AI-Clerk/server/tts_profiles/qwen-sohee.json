@@ -1,0 +1,11 @@
+{
+  "name": "Qwen3-TTS 1.7B Q8 · 한국어 여성 Sohee",
+  "engine": "qwen_cpp",
+  "model": "Qwen3-TTS-12Hz-1.7B-CustomVoice",
+  "model_path": "../../.models/qwen3-tts-1.7b",
+  "model_file": "qwen-talker-1.7b-customvoice-Q8_0.gguf",
+  "speaker": "sohee",
+  "language": "ko",
+  "speed": 1.0,
+  "instruction": "Speak in Korean with a warm, calm, natural conversational tone. Use clear pronunciation and a comfortable pace, with short natural pauses. Avoid exaggerated emotion or an overly theatrical announcer delivery."
+}

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kiosk-handset-asr"
+version = "0.2.0"
+description = "USB handset Korean ASR with switchable denoising and AI-Clerk integration"
+requires-python = ">=3.11"
+dependencies = ["sherpa-onnx==1.13.5", "numpy>=1.26,<3", "sounddevice>=0.5,<1", "soxr>=1,<2", "python-dotenv>=1,<2"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+kiosk-asr = "kiosk_asr.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

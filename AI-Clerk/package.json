@@ -1,0 +1,49 @@
+{
+  "name": "ai-clerk-voice-agent",
+  "version": "0.1.0",
+  "private": true,
+  "files": [
+    "server/",
+    "kiosk/*.py",
+    "kiosk/*.js",
+    "kiosk/requirements.txt",
+    "docs/",
+    "scripts/",
+    "README.md",
+    "speech-models.md",
+    "Start-Voice-Lab.cmd",
+    "Start-Candidate-Voices.cmd",
+    "SECURITY.md",
+    ".env.example",
+    ".npmignore",
+    ".githooks/"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=22.15"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/main.js",
+    "dev": "node --env-file-if-exists=.env --watch server/main.js",
+    "test": "node --test tests/*.test.js",
+    "test:live": "node --env-file-if-exists=.env scripts/live-check.js",
+    "test:conversation": "node --env-file-if-exists=.env scripts/check-conversation.js",
+    "test:additions": "node --env-file-if-exists=.env scripts/check-additions.js",
+    "test:speech": "node --env-file-if-exists=.env scripts/check-speech.js",
+    "test:chat": "node --env-file-if-exists=.env scripts/text-chat.js",
+    "test:chat:mock": "node scripts/text-chat.js --mock",
+    "demo": "node scripts/demo.js",
+    "check": "node scripts/check.js",
+    "security:check": "node scripts/check-secrets.js",
+    "security:staged": "node scripts/check-secrets.js --staged",
+    "security:history": "node scripts/check-secrets.js --history",
+    "security:install": "node scripts/install-hooks.js",
+    "security:package": "node scripts/check-package.js",
+    "prepare": "node scripts/install-hooks.js",
+    "prepack": "node scripts/check-secrets.js && node scripts/check-package.js"
+  },
+  "dependencies": {
+    "acorn": "^8.15.0",
+    "zod": "^4.0.0"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Korean female guide · Supertonic 3 F1",
+  "engine": "supertonic",
+  "model": "supertonic-3",
+  "model_path": "../../.models/supertonic-3",
+  "voice_path": "../../.models/supertonic-3/voice_styles/F1.json",
+  "language": "ko",
+  "speed": 1.0,
+  "steps": 8
+}
